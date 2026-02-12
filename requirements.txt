@@ -1,0 +1,20 @@
+# Core dependency
+ragas>=0.2.0
+
+# Required by ragas
+pydantic>=2.0
+tqdm
+
+# For result analysis
+pandas
+
+# For tests
+pytest
+
+# Optional: LLM providers (uncomment as needed)
+# openai
+# anthropic
+# langchain-openai
+
+# Optional: for YAML config loading
+# pyyaml
